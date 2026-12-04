@@ -1,0 +1,581 @@
+[
+ {
+  "id": "f1",
+  "type": "single-fact",
+  "q": "Who founded Klarna?",
+  "gold": [
+   [
+    "Siemiatkowski"
+   ],
+   [
+    "Adalberth"
+   ],
+   [
+    "Jacobsson"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "f2",
+  "type": "single-fact",
+  "q": "Where is Bolt headquartered?",
+  "gold": [
+   [
+    "Tallinn"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "f3",
+  "type": "single-fact",
+  "q": "When did Northvolt file for bankruptcy in Sweden?",
+  "gold": [
+   [
+    "March 12, 2025",
+    "12 March 2025"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "f4",
+  "type": "single-fact",
+  "q": "Who founded Celonis?",
+  "gold": [
+   [
+    "Rinke"
+   ],
+   [
+    "Nominacher"
+   ],
+   [
+    "Klenk"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "f5",
+  "type": "single-fact",
+  "q": "How much did Getir pay to acquire Gorillas?",
+  "gold": [
+   [
+    "$1.2 billion",
+    "$1.25 billion"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "f6",
+  "type": "single-fact",
+  "q": "Which company acquired Wolt?",
+  "gold": [
+   [
+    "DoorDash"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m1",
+  "type": "multi-hop",
+  "q": "Which companies has Temasek invested in?",
+  "gold": [
+   [
+    "Adyen"
+   ],
+   [
+    "Lazada"
+   ],
+   [
+    "SoundCloud"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m2",
+  "type": "multi-hop",
+  "q": "Which companies did Index Ventures invest in?",
+  "gold": [
+   [
+    "Adyen"
+   ],
+   [
+    "SoundCloud"
+   ],
+   [
+    "Wise"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m3",
+  "type": "multi-hop",
+  "q": "Which European startups has Tencent invested in?",
+  "gold": [
+   [
+    "Lilium"
+   ],
+   [
+    "N26"
+   ],
+   [
+    "Scalable Capital"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m4",
+  "type": "multi-hop",
+  "q": "Which companies has Sequoia Capital backed?",
+  "gold": [
+   [
+    "Bolt"
+   ],
+   [
+    "Klarna"
+   ],
+   [
+    "Trade Republic"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m5",
+  "type": "multi-hop",
+  "q": "Which companies did the Samwer brothers found or fund?",
+  "gold": [
+   [
+    "Rocket Internet"
+   ],
+   [
+    "Zalando"
+   ],
+   [
+    "Trivago"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m6",
+  "type": "multi-hop",
+  "q": "Which companies did Rocket Internet found or invest in?",
+  "gold": [
+   [
+    "Zalando"
+   ],
+   [
+    "Delivery Hero"
+   ],
+   [
+    "HelloFresh"
+   ],
+   [
+    "Jumia"
+   ],
+   [
+    "Foodpanda"
+   ],
+   [
+    "Global Fashion Group",
+    "GFG"
+   ],
+   [
+    "Lazada"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m7",
+  "type": "multi-hop",
+  "q": "Which food delivery companies has Prosus held stakes in?",
+  "gold": [
+   [
+    "Delivery Hero"
+   ],
+   [
+    "Just Eat Takeaway"
+   ],
+   [
+    "Swiggy"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "m8",
+  "type": "multi-hop",
+  "q": "Which investor backed both Celonis and Trade Republic?",
+  "gold": [
+   [
+    "Accel"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "g1",
+  "type": "global",
+  "q": "Which companies in this dataset went bankrupt or insolvent?",
+  "gold": [
+   [
+    "Northvolt"
+   ],
+   [
+    "Lilium"
+   ],
+   [
+    "Volocopter"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "g2",
+  "type": "global",
+  "q": "Which companies were founded or are headquartered in Munich?",
+  "gold": [
+   [
+    "Celonis"
+   ],
+   [
+    "Personio"
+   ],
+   [
+    "Scalable Capital"
+   ],
+   [
+    "FlixBus"
+   ],
+   [
+    "Trade Republic"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "g3",
+  "type": "global",
+  "q": "Which companies are headquartered in Berlin?",
+  "gold": [
+   [
+    "Delivery Hero"
+   ],
+   [
+    "HelloFresh"
+   ],
+   [
+    "N26"
+   ],
+   [
+    "Rocket Internet"
+   ],
+   [
+    "SoundCloud"
+   ],
+   [
+    "Trade Republic"
+   ],
+   [
+    "Zalando"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "g4",
+  "type": "global",
+  "q": "Which companies has Delivery Hero acquired?",
+  "gold": [
+   [
+    "Foodpanda"
+   ],
+   [
+    "Foodora"
+   ],
+   [
+    "Yemeksepeti"
+   ],
+   [
+    "PedidosYa"
+   ],
+   [
+    "Instashop"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "g5",
+  "type": "global",
+  "q": "Which food delivery or grocery delivery startups were bought by a rival?",
+  "gold": [
+   [
+    "Wolt"
+   ],
+   [
+    "Gorillas"
+   ],
+   [
+    "Foodpanda"
+   ],
+   [
+    "Just Eat Takeaway"
+   ]
+  ],
+  "set": "dev"
+ },
+ {
+  "id": "h1",
+  "type": "single-fact",
+  "q": "Who founded Adyen?",
+  "gold": [
+   [
+    "van der Does"
+   ],
+   [
+    "Schuijff"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h2",
+  "type": "single-fact",
+  "q": "Who founded FlixBus?",
+  "gold": [
+   [
+    "Krauss"
+   ],
+   [
+    "Engert"
+   ],
+   [
+    "Schwämmlein"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h3",
+  "type": "single-fact",
+  "q": "When did Volocopter file for insolvency?",
+  "gold": [
+   [
+    "30 December 2024",
+    "December 30, 2024"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h4",
+  "type": "multi-hop",
+  "q": "Which companies has General Atlantic invested in?",
+  "gold": [
+   [
+    "Adyen"
+   ],
+   [
+    "FlixBus",
+    "FlixMobility"
+   ],
+   [
+    "Klarna"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h5",
+  "type": "multi-hop",
+  "q": "Which companies did 83North back?",
+  "gold": [
+   [
+    "Celonis"
+   ],
+   [
+    "Wolt"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h6",
+  "type": "multi-hop",
+  "q": "Which companies has Balderton Capital invested in?",
+  "gold": [
+   [
+    "Contentful"
+   ],
+   [
+    "Scalable Capital"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h7",
+  "type": "multi-hop",
+  "q": "Which companies has Tiger Global invested in?",
+  "gold": [
+   [
+    "Contentful"
+   ],
+   [
+    "Wolt"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h8",
+  "type": "global",
+  "q": "Which companies are listed on the Frankfurt Stock Exchange?",
+  "gold": [
+   [
+    "Delivery Hero"
+   ],
+   [
+    "Global Fashion Group",
+    "GFG"
+   ],
+   [
+    "HelloFresh"
+   ],
+   [
+    "Rocket Internet"
+   ],
+   [
+    "Zalando"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "h9",
+  "type": "global",
+  "q": "Which companies in the dataset are Swedish?",
+  "gold": [
+   [
+    "Kinnevik"
+   ],
+   [
+    "Klarna"
+   ],
+   [
+    "Northvolt"
+   ]
+  ],
+  "set": "heldout"
+ },
+ {
+  "id": "b1",
+  "set": "blind",
+  "type": "single-fact",
+  "q": "Who founded Bolt?",
+  "gold": [
+   [
+    "Villig"
+   ]
+  ]
+ },
+ {
+  "id": "b2",
+  "set": "blind",
+  "type": "single-fact",
+  "q": "Who founded Delivery Hero?",
+  "gold": [
+   [
+    "Östberg"
+   ],
+   [
+    "Hebenstreit"
+   ],
+   [
+    "Fuhrmann"
+   ],
+   [
+    "Gadowski"
+   ]
+  ]
+ },
+ {
+  "id": "b3",
+  "set": "blind",
+  "type": "multi-hop",
+  "q": "Which companies has Kinnevik invested in?",
+  "gold": [
+   [
+    "Rocket Internet"
+   ],
+   [
+    "Zalando"
+   ],
+   [
+    "Global Fashion Group",
+    "GFG"
+   ],
+   [
+    "Foodpanda"
+   ],
+   [
+    "Lazada"
+   ]
+  ]
+ },
+ {
+  "id": "b4",
+  "set": "blind",
+  "type": "multi-hop",
+  "q": "Which companies did DST Global invest in?",
+  "gold": [
+   [
+    "Klarna"
+   ],
+   [
+    "Wolt"
+   ]
+  ]
+ },
+ {
+  "id": "b5",
+  "set": "blind",
+  "type": "multi-hop",
+  "q": "Which companies has Alibaba invested in?",
+  "gold": [
+   [
+    "Lazada"
+   ],
+   [
+    "Klarna"
+   ]
+  ]
+ },
+ {
+  "id": "b6",
+  "set": "blind",
+  "type": "global",
+  "q": "Which companies were founded in Stockholm?",
+  "gold": [
+   [
+    "Klarna"
+   ],
+   [
+    "SoundCloud"
+   ],
+   [
+    "Spotify"
+   ]
+  ]
+ }
+]

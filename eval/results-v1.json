@@ -1,0 +1,915 @@
+{
+ "budget": 3200,
+ "summary": {
+  "single-fact": {
+   "n": 9,
+   "vector": 1,
+   "graph": 0.8888888888888888,
+   "vectorDocs": 1.2222222222222223,
+   "graphDocs": 3.3333333333333335
+  },
+  "multi-hop": {
+   "n": 12,
+   "vector": 0.7341269841269842,
+   "graph": 0.8888888888888888,
+   "vectorDocs": 3.3333333333333335,
+   "graphDocs": 6.583333333333333
+  },
+  "global": {
+   "n": 7,
+   "vector": 0.5459183673469388,
+   "graph": 0.7166666666666667,
+   "vectorDocs": 4,
+   "graphDocs": 8.142857142857142
+  },
+  "dev set": {
+   "n": 19,
+   "vector": 0.7454887218045113,
+   "graph": 0.9131578947368422,
+   "vectorDocs": 2.789473684210526,
+   "graphDocs": 6.157894736842105
+  },
+  "held-out set": {
+   "n": 9,
+   "vector": 0.8296296296296296,
+   "graph": 0.7037037037037037,
+   "vectorDocs": 2.888888888888889,
+   "graphDocs": 5.444444444444445
+  },
+  "all": {
+   "n": 28,
+   "vector": 0.7725340136054423,
+   "graph": 0.8458333333333333,
+   "vectorDocs": 2.8214285714285716,
+   "graphDocs": 5.928571428571429
+  }
+ },
+ "rows": [
+  {
+   "id": "f1",
+   "set": "dev",
+   "type": "single-fact",
+   "q": "Who founded Klarna?",
+   "gold": [
+    "Siemiatkowski",
+    "Adalberth",
+    "Jacobsson"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 1,
+    "chars": 2966
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 2,
+    "chars": 3136
+   }
+  },
+  {
+   "id": "f2",
+   "set": "dev",
+   "type": "single-fact",
+   "q": "Where is Bolt headquartered?",
+   "gold": [
+    "Tallinn"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 1,
+    "chars": 3127
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 2,
+    "chars": 3160
+   }
+  },
+  {
+   "id": "f3",
+   "set": "dev",
+   "type": "single-fact",
+   "q": "When did Northvolt file for bankruptcy in Sweden?",
+   "gold": [
+    "March 12, 2025"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 1,
+    "chars": 2952
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 3,
+    "chars": 3115
+   }
+  },
+  {
+   "id": "f4",
+   "set": "dev",
+   "type": "single-fact",
+   "q": "Who founded Celonis?",
+   "gold": [
+    "Rinke",
+    "Nominacher",
+    "Klenk"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 1,
+    "chars": 2833
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 3106
+   }
+  },
+  {
+   "id": "f5",
+   "set": "dev",
+   "type": "single-fact",
+   "q": "How much did Getir pay to acquire Gorillas?",
+   "gold": [
+    "$1.2 billion"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 2,
+    "chars": 2856
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 3,
+    "chars": 3174
+   }
+  },
+  {
+   "id": "f6",
+   "set": "dev",
+   "type": "single-fact",
+   "q": "Which company acquired Wolt?",
+   "gold": [
+    "DoorDash"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 2,
+    "chars": 2841
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 3,
+    "chars": 3161
+   }
+  },
+  {
+   "id": "m1",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which companies has Temasek invested in?",
+   "gold": [
+    "Adyen",
+    "Lazada",
+    "SoundCloud"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 3058
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 3188
+   }
+  },
+  {
+   "id": "m2",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which companies did Index Ventures invest in?",
+   "gold": [
+    "Adyen",
+    "SoundCloud",
+    "Wise"
+   ],
+   "vector": {
+    "recall": 0.3333333333333333,
+    "found": [
+     false,
+     false,
+     true
+    ],
+    "docs": 3,
+    "chars": 3126
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 6,
+    "chars": 3115
+   }
+  },
+  {
+   "id": "m3",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which European startups has Tencent invested in?",
+   "gold": [
+    "Lilium",
+    "N26",
+    "Scalable Capital"
+   ],
+   "vector": {
+    "recall": 0.3333333333333333,
+    "found": [
+     false,
+     false,
+     true
+    ],
+    "docs": 3,
+    "chars": 2894
+   },
+   "graph": {
+    "recall": 0.6666666666666666,
+    "found": [
+     true,
+     false,
+     true
+    ],
+    "docs": 5,
+    "chars": 3151
+   }
+  },
+  {
+   "id": "m4",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which companies has Sequoia Capital backed?",
+   "gold": [
+    "Bolt",
+    "Klarna",
+    "Trade Republic"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 3038
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 10,
+    "chars": 3195
+   }
+  },
+  {
+   "id": "m5",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which companies did the Samwer brothers found or fund?",
+   "gold": [
+    "Rocket Internet",
+    "Zalando",
+    "Trivago"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 4,
+    "chars": 2937
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 8,
+    "chars": 3137
+   }
+  },
+  {
+   "id": "m6",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which companies did Rocket Internet found or invest in?",
+   "gold": [
+    "Zalando",
+    "Delivery Hero",
+    "HelloFresh",
+    "Jumia",
+    "Foodpanda",
+    "Global Fashion Group",
+    "Lazada"
+   ],
+   "vector": {
+    "recall": 0.14285714285714285,
+    "found": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "docs": 1,
+    "chars": 3036
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "docs": 8,
+    "chars": 3136
+   }
+  },
+  {
+   "id": "m7",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which food delivery companies has Prosus held stakes in?",
+   "gold": [
+    "Delivery Hero",
+    "Just Eat Takeaway",
+    "Swiggy"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 3,
+    "chars": 2861
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 6,
+    "chars": 3174
+   }
+  },
+  {
+   "id": "m8",
+   "set": "dev",
+   "type": "multi-hop",
+   "q": "Which investor backed both Celonis and Trade Republic?",
+   "gold": [
+    "Accel"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 1,
+    "chars": 3063
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 5,
+    "chars": 3195
+   }
+  },
+  {
+   "id": "g1",
+   "set": "dev",
+   "type": "global",
+   "q": "Which companies in this dataset went bankrupt or insolvent?",
+   "gold": [
+    "Northvolt",
+    "Lilium",
+    "Volocopter"
+   ],
+   "vector": {
+    "recall": 0.3333333333333333,
+    "found": [
+     false,
+     true,
+     false
+    ],
+    "docs": 5,
+    "chars": 2824
+   },
+   "graph": {
+    "recall": 0.3333333333333333,
+    "found": [
+     false,
+     true,
+     false
+    ],
+    "docs": 11,
+    "chars": 3157
+   }
+  },
+  {
+   "id": "g2",
+   "set": "dev",
+   "type": "global",
+   "q": "Which companies were founded or are headquartered in Munich?",
+   "gold": [
+    "Celonis",
+    "Personio",
+    "Scalable Capital",
+    "FlixBus",
+    "Trade Republic"
+   ],
+   "vector": {
+    "recall": 0.4,
+    "found": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "docs": 6,
+    "chars": 2861
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "docs": 11,
+    "chars": 3124
+   }
+  },
+  {
+   "id": "g3",
+   "set": "dev",
+   "type": "global",
+   "q": "Which companies are headquartered in Berlin?",
+   "gold": [
+    "Delivery Hero",
+    "HelloFresh",
+    "N26",
+    "Rocket Internet",
+    "SoundCloud",
+    "Trade Republic",
+    "Zalando"
+   ],
+   "vector": {
+    "recall": 0.5714285714285714,
+    "found": [
+     true,
+     false,
+     false,
+     true,
+     false,
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 2853
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "docs": 12,
+    "chars": 3168
+   }
+  },
+  {
+   "id": "g4",
+   "set": "dev",
+   "type": "global",
+   "q": "Which companies has Delivery Hero acquired?",
+   "gold": [
+    "Foodpanda",
+    "Foodora",
+    "Yemeksepeti",
+    "PedidosYa",
+    "Instashop"
+   ],
+   "vector": {
+    "recall": 0.8,
+    "found": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "docs": 1,
+    "chars": 3085
+   },
+   "graph": {
+    "recall": 0.6,
+    "found": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ],
+    "docs": 4,
+    "chars": 3171
+   }
+  },
+  {
+   "id": "g5",
+   "set": "dev",
+   "type": "global",
+   "q": "Which food delivery or grocery delivery startups were bought by a rival?",
+   "gold": [
+    "Wolt",
+    "Gorillas",
+    "Foodpanda",
+    "Just Eat Takeaway"
+   ],
+   "vector": {
+    "recall": 0.25,
+    "found": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "docs": 3,
+    "chars": 3039
+   },
+   "graph": {
+    "recall": 0.75,
+    "found": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "docs": 8,
+    "chars": 3196
+   }
+  },
+  {
+   "id": "h1",
+   "set": "heldout",
+   "type": "single-fact",
+   "q": "Who founded Adyen?",
+   "gold": [
+    "van der Does",
+    "Schuijff"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true
+    ],
+    "docs": 1,
+    "chars": 2869
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 3174
+   }
+  },
+  {
+   "id": "h2",
+   "set": "heldout",
+   "type": "single-fact",
+   "q": "Who founded FlixBus?",
+   "gold": [
+    "Krauss",
+    "Engert",
+    "Schwämmlein"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 1,
+    "chars": 2970
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 3,
+    "chars": 3200
+   }
+  },
+  {
+   "id": "h3",
+   "set": "heldout",
+   "type": "single-fact",
+   "q": "When did Volocopter file for insolvency?",
+   "gold": [
+    "30 December 2024"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true
+    ],
+    "docs": 1,
+    "chars": 2741
+   },
+   "graph": {
+    "recall": 0,
+    "found": [
+     false
+    ],
+    "docs": 4,
+    "chars": 3166
+   }
+  },
+  {
+   "id": "h4",
+   "set": "heldout",
+   "type": "multi-hop",
+   "q": "Which companies has General Atlantic invested in?",
+   "gold": [
+    "Adyen",
+    "FlixBus",
+    "Klarna"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 2982
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true
+    ],
+    "docs": 11,
+    "chars": 3141
+   }
+  },
+  {
+   "id": "h5",
+   "set": "heldout",
+   "type": "multi-hop",
+   "q": "Which companies did 83North back?",
+   "gold": [
+    "Celonis",
+    "Wolt"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 2980
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 3173
+   }
+  },
+  {
+   "id": "h6",
+   "set": "heldout",
+   "type": "multi-hop",
+   "q": "Which companies has Balderton Capital invested in?",
+   "gold": [
+    "Contentful",
+    "Scalable Capital"
+   ],
+   "vector": {
+    "recall": 1,
+    "found": [
+     true,
+     true
+    ],
+    "docs": 3,
+    "chars": 2725
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true
+    ],
+    "docs": 7,
+    "chars": 3156
+   }
+  },
+  {
+   "id": "h7",
+   "set": "heldout",
+   "type": "multi-hop",
+   "q": "Which companies has Tiger Global invested in?",
+   "gold": [
+    "Contentful",
+    "Wolt"
+   ],
+   "vector": {
+    "recall": 0,
+    "found": [
+     false,
+     false
+    ],
+    "docs": 2,
+    "chars": 2952
+   },
+   "graph": {
+    "recall": 0,
+    "found": [
+     false,
+     false
+    ],
+    "docs": 3,
+    "chars": 1028
+   }
+  },
+  {
+   "id": "h8",
+   "set": "heldout",
+   "type": "global",
+   "q": "Which companies are listed on the Frankfurt Stock Exchange?",
+   "gold": [
+    "Delivery Hero",
+    "Global Fashion Group",
+    "HelloFresh",
+    "Rocket Internet",
+    "Zalando"
+   ],
+   "vector": {
+    "recall": 0.8,
+    "found": [
+     false,
+     true,
+     true,
+     true,
+     true
+    ],
+    "docs": 5,
+    "chars": 2992
+   },
+   "graph": {
+    "recall": 1,
+    "found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "docs": 7,
+    "chars": 3163
+   }
+  },
+  {
+   "id": "h9",
+   "set": "heldout",
+   "type": "global",
+   "q": "Which companies in the dataset are Swedish?",
+   "gold": [
+    "Kinnevik",
+    "Klarna",
+    "Northvolt"
+   ],
+   "vector": {
+    "recall": 0.6666666666666666,
+    "found": [
+     true,
+     true,
+     false
+    ],
+    "docs": 3,
+    "chars": 3112
+   },
+   "graph": {
+    "recall": 0.3333333333333333,
+    "found": [
+     false,
+     true,
+     false
+    ],
+    "docs": 4,
+    "chars": 3193
+   }
+  }
+ ],
+ "ranAt": "2026-12-04T21:57:21.307Z"
+}
