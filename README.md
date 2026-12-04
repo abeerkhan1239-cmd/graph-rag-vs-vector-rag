@@ -1,5 +1,7 @@
 # GraphRAG vs Vector RAG: a side-by-side comparison
 
+**Live demo: https://graph-rag-vs-vector-rag.vercel.app**
+
 Ask one question. Two retrievers pick context from the same corpus with the same 3,200-character budget, and the app shows what each one found, which required facts made it in, and the part of the knowledge graph the graph retriever used.
 
 ## The problem
@@ -9,6 +11,8 @@ Standard RAG takes the text chunks most similar to the question. That works when
 ## Results (34 questions, 3 question sets)
 
 Score = share of the facts an answer must contain (names, dates, amounts) that reach the model's context. If a fact never reaches the context, no model can answer it faithfully.
+
+![Benchmark: share of answer facts found by method and question type](docs/charts/benchmark.png)
 
 | Question type | n | Vector RAG | GraphRAG | Hybrid |
 |---|---|---|---|---|
